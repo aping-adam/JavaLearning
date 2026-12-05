@@ -1,0 +1,1 @@
+App.class je trida, vytvorena pro tu lekci. Nemenit!! java tridu aktualizuje sama
